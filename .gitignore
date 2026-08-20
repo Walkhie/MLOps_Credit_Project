@@ -1,0 +1,144 @@
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# =========================
+# Jupyter Notebook
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+# Environment variables
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDEs / Editors
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Testing / Coverage
+# =========================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+
+# =========================
+# Data
+# =========================
+
+# Raw / processed data
+data/raw/
+data/processed/
+
+# Large datasets
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# =========================
+# Machine Learning
+# =========================
+
+# Trained models
+models/
+*.joblib
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+
+# ML experiment outputs
+mlruns/
+wandb/
+runs/
+
+# =========================
+# ETL outputs
+# =========================
+
+output/
+outputs/
+tmp/
+temp/
+
+# =========================
+# Secrets / credentials
+# =========================
+
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# =========================
+# MLOps / Cloud
+# =========================
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# DVC
+.dvc/cache/
+
+# =========================
+# Project-specific
+# =========================
+
+*.tmp
+*.bak
